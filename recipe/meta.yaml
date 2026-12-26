@@ -1,14 +1,13 @@
 {% set name = "eeg_positions" %}
-{% set version = "2.1.2" %}
-{% set python_min = "3.9" %}
+{% set version = "2.2.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/eeg_positions-{{ version }}.tar.gz
-  sha256: 3677b366b7a9ec75cb9fd032af4d97b3b7220fc037441bdcf41dd87b3e48d788
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/eeg_positions-{{ version }}.tar.gz
+  sha256: 0f4113c96a619c09d35ba8eeccd8b24951e85f0130a4f4104192badac17963b3
 
 build:
   noarch: python
